@@ -30,20 +30,25 @@ Pronto para publicar no **GitHub Pages** ou na **Vercel**.
 ├── index.html          # página única, todas as seções
 ├── css/styles.css      # design system + layout + responsivo
 ├── js/main.js          # interações (vanilla, sem libs)
-└── assets/img/         # logo, monograma, favicon, artes da marca
+└── assets/img/         # logo, monograma, favicon e imagem de Open Graph
 ```
+
+Não há imagens de conteúdo: **todos os blocos visuais são compostos em HTML/CSS/SVG.**
+As únicas imagens do projeto são derivadas do logotipo da marca — recortadas e com o
+fundo preto convertido em transparência real, para assentarem sobre qualquer fundo.
 
 ### Seções da página
 
 1. **Hero** — proposta de valor, CTAs e selo do CRC
-2. **100% Digital** — os quatro pilares do atendimento remoto
-3. **Serviços** — os 7 serviços do escritório
-4. **Consultoria inicial sem custo** — análise de MEI / Simples Nacional
-5. **Como funciona** — os 4 passos da contratação
-6. **O contador** — Adaelson Hubner e o registro no CRC
-7. **Dúvidas frequentes** — acordeão
-8. **Contato** — formulário que abre a conversa no WhatsApp
-9. **Rodapé** — dados cadastrais e canais
+2. **100% Digital** — comparativo escritório tradicional × Hubner
+3. **Serviços** — os 7 serviços do escritório, com ícones
+4. **Para quem é** — cenários atendidos, em chips
+5. **Consultoria inicial sem custo** — cartão de diagnóstico (MEI / Simples Nacional)
+6. **Como funciona** — os 4 passos da contratação
+7. **O contador** — cartão de credenciais de Adaelson Hubner
+8. **Dúvidas frequentes** — acordeão
+9. **Contato** — formulário que abre a conversa no WhatsApp
+10. **Rodapé** — dados cadastrais e canais
 
 ---
 
@@ -98,4 +103,4 @@ comando de build vazio e o *output directory* como a raiz.
 | Número do WhatsApp | `js/main.js` (constante `WHATSAPP`) e os links `wa.me` no `index.html` |
 | Cores e tipografia | bloco `:root` em `css/styles.css` |
 | Serviços, FAQ, textos | `index.html` |
-| Logo e artes | `assets/img/` |
+| Logo e favicon | `assets/img/` |
